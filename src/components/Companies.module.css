@@ -1,0 +1,56 @@
+.companiesSection {
+  padding: 40px 0 80px 0;
+}
+
+.companiesContainer {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.companiesTitle {
+  font-size: 1.2rem;
+  color: var(--text-dark);
+  font-weight: 700;
+  line-height: 1.4;
+  min-width: 200px;
+}
+
+.logos {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex: 1;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #666;
+  opacity: 0.8;
+  transition: opacity 0.3s, transform 0.3s;
+}
+
+.logo:hover {
+  opacity: 1;
+  transform: scale(1.05);
+}
+
+.google { color: #4285F4; }
+.slack { color: #E01E5A; }
+.grab { color: #00B14F; }
+.udemy { color: #A435F0; }
+.harvard {
+  color: #A51C30;
+  font-family: serif;
+  font-size: 1.2rem;
+  text-align: center;
+  line-height: 1;
+}
+
+.harvard span {
+  font-size: 0.6rem;
+  letter-spacing: 2px;
+}

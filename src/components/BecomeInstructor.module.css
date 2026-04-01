@@ -1,0 +1,50 @@
+.instructorSection {
+  padding: 80px 0 100px 0;
+}
+
+.ctaBox {
+  background: var(--bg-dark);
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+  align-items: stretch;
+  position: relative;
+}
+
+.content {
+  flex: 1;
+  padding: 70px 60px;
+  color: white;
+  z-index: 2;
+}
+
+.title {
+  font-size: 2.8rem;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: #ccc;
+  font-weight: 400;
+}
+
+.graphics {
+  flex: 1;
+  position: relative;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+}
+
+.characterMock {
+  width: 90%;
+  height: 110%;
+  background: #B6C6D3;
+  margin-top: -10%;
+  border-radius: 50px 0 0 0;
+  position: relative;
+}
